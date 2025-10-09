@@ -50,7 +50,7 @@ ML MINI PROJECT/
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/HinalDodia/MOVIE-RECOMMENDATION-
 cd "ML MINI PROJECT"
 ````
 
@@ -107,5 +107,5 @@ by *Hinal Dodia* 🎓
 
 ---
 
-👉 Do you want me to also create a **`requirements.txt` file** for your project so that you can include it in GitHub?
+
 ```
